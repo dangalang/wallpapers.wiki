@@ -1,6 +1,4 @@
-# Landscapes
-
-Digital
+[Digital](https://github.com/dangalang/wallpapers/wiki/Digital-Landscapes)
 
 Unknown
 
